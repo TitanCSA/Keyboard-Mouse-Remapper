@@ -129,6 +129,9 @@ are not guaranteed to compile unchanged.
 
 ## Source and build
 
+Build the remapper with the classic Interceptor Keyboard & Mouse SDK. The separate [Keyboard Mouse READ SDK](https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/) is available for applications using the Windows class-read path.
+
+
 The matching Interceptor-Keyboard-Mouse demo driver source is available; see
 [driver/README.md](driver/README.md) for build instructions and separate
 evaluation-source terms. Those terms apply to Titan-authored driver code. Third-party
